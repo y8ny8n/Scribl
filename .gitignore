@@ -1,0 +1,51 @@
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+.swiftpm/
+Package.resolved
+
+# Xcode Project
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+
+# macOS
+.DS_Store
+
+# MLX Model (번들 용량이 너무 커서 Git에 올리지 않음)
+# 937MB 모델 파일 — 별도 다운로드 필요
+Scribl/Resources/MLXModel/*.safetensors
+Scribl/Resources/MLXModel/tokenizer.json
+
+# CocoaPods
+Pods/
+
+# Swift Package Manager
+.build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# 기타
+*.log
+*.orig
+*.tmp
+.vscode/
+.idea/

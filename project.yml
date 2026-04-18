@@ -1,0 +1,65 @@
+name: Scribl
+options:
+  bundleIdPrefix: com.scribl
+  deploymentTarget:
+    iOS: "18.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    GENERATE_INFOPLIST_FILE: true
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: 1
+packages:
+  mlx-swift-lm:
+    url: https://github.com/ml-explore/mlx-swift-lm
+    exactVersion: "2.31.3"
+targets:
+  Scribl:
+    type: application
+    platform: iOS
+    sources:
+      - path: Scribl
+        excludes:
+          - "Resources/MLXModel/**"
+      - path: Scribl/Resources/MLXModel
+        type: folder
+        buildPhase: resources
+      - path: Shared
+    dependencies:
+      - package: mlx-swift-lm
+        product: MLXLLM
+      - package: mlx-swift-lm
+        product: MLXLMCommon
+      - target: ScriblWidget
+    settings:
+      base:
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"
+        INFOPLIST_KEY_CFBundleDisplayName: "끄적"
+        INFOPLIST_KEY_NSSupportsLiveActivities: false
+        PRODUCT_BUNDLE_IDENTIFIER: com.scribl.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_ENTITLEMENTS: Scribl/Scribl.entitlements
+
+  ScriblWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ScriblWidget
+      - path: Shared
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: ScriblWidget/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.scribl.app.widget
+        SKIP_INSTALL: YES
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_ENTITLEMENTS: ScriblWidget/ScriblWidget.entitlements
+    dependencies:
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework

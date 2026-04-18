@@ -1,0 +1,792 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0464988204BE9F6F4EBF3861 /* ScriblWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 186D60B49CD447384DD9643F /* ScriblWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1556DFB82E3C424E47EA6A5B /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A3A449CC01010911714DDA /* Category.swift */; };
+		18F90D05E798176CC96FEA7E /* QuickEntryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 606FCAB9E6F24126BE5CB6FB /* QuickEntryViewModel.swift */; };
+		21E3B5C53C14D951C6F3D936 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E49735FCFCC49BAAA3CDB590 /* TimelineView.swift */; };
+		24470FE4F55D694745519E09 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9FD8A677454F59E6FCF3758 /* CalendarView.swift */; };
+		24F24857DB233EF8DE5FF43D /* ScriblApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9854B9C8C1A7AB7D0B0427FF /* ScriblApp.swift */; };
+		29DE94EC094176BF43382846 /* CategoryPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6303B9910A94C7E6DEC8F890 /* CategoryPicker.swift */; };
+		2BF5B77D18874764FB935A22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D6BE9A75FF5609AA6158890A /* Assets.xcassets */; };
+		2EB2BD6536D334D3858E78C3 /* ScriblEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0694550F5C817EDDB09D41 /* ScriblEntry.swift */; };
+		39012197514A56FCB5B5CEBC /* WidgetDataSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EA2ADA3F9B73108A35DC2FE /* WidgetDataSync.swift */; };
+		4252150D3B137202C066D27C /* ProcessingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80CC0D6A6630C30D1473E73F /* ProcessingState.swift */; };
+		4690F6BCC2B8D5D25428FD70 /* ScriblShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F6AFD896EFC7ED87CFA8084 /* ScriblShortcuts.swift */; };
+		4B9CB61FD1BF1E16555A1D9F /* SearchEntryIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871F1664AEECFC94602313ED /* SearchEntryIntent.swift */; };
+		4F239CE70DFB651C82CC5DA0 /* EntryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D754A468777D6B25B1191D54 /* EntryRepository.swift */; };
+		50F99678FF96A19BD362E97D /* QuickEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95423B62A0933BBCC256A31D /* QuickEntryView.swift */; };
+		528C54F3961673368C2505A5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69593A3053EFD0559942B66 /* SettingsView.swift */; };
+		6893B4E791C76F64FDB2C4C6 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918AAFB863A5AF026DD72C1A /* CalendarViewModel.swift */; };
+		7D26231C54119FBEF3F74E8F /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = 2E794561662AC634E81E0EA5 /* MLXLMCommon */; };
+		7D2AF398F5906A6FF4395DE8 /* TimelineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CEAFB3C30DD7040DF3533B /* TimelineViewModel.swift */; };
+		855046222577996C016384D8 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 114F5DF14840C12B61D604BF /* WidgetKit.framework */; };
+		85F2CB9CE459A02307B40038 /* CategoryManageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3215094792F8D5643203CD9 /* CategoryManageView.swift */; };
+		879FCEAE5633F54412FCB395 /* UserCorrection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D8C6018D073A58AFF67CF8 /* UserCorrection.swift */; };
+		8F25FAF5E2F6DD11080853DB /* DataQueryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC8CD579EC6851EF5AF385C1 /* DataQueryService.swift */; };
+		995910336C7E30D3B9425E4D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC97191EA15F0D89940069F4 /* SwiftUI.framework */; };
+		A3CA08AD4616B23C31DC2769 /* CategoryClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB88757B218AFFDD1E469721 /* CategoryClassifier.swift */; };
+		A5AB0429C047BB35B16EB514 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6450FA7E34F54890FED241AF /* SettingsViewModel.swift */; };
+		A79D48E6B6882A335EEB52E7 /* ClassificationLearner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90157C17FE6F7EBDBB4FA566 /* ClassificationLearner.swift */; };
+		B38258C5CF0540CAC81FE708 /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = 1C3E77535464EF285F2A8C60 /* MLXLLM */; };
+		C0B1920CF009EBCD8321645B /* LocalLLMClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D81E7134418AB713D1BECB6 /* LocalLLMClassifier.swift */; };
+		C53AE10C9F6CB778EED7370D /* MLXModel in Resources */ = {isa = PBXBuildFile; fileRef = 2DB8EA4A6836F2E83FBC1FB0 /* MLXModel */; };
+		C5A39E55D58EA9208F75873B /* AddEntryIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFECF0CFEB1481B09A42E1D /* AddEntryIntent.swift */; };
+		C98492861415510E6104F528 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 875DD2BE5E44F7E4A3312C9E /* Tag.swift */; };
+		CB949070487368E3EE403ADD /* MoodPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93A8878B9448B62525F68DA9 /* MoodPicker.swift */; };
+		CF3665E26427D3A9D0C9239D /* TagInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332A3D6834C3554AE8CC8187 /* TagInputView.swift */; };
+		CF83790AB51D776F6AE65383 /* FastRuleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33E4F3E33B7CD6841B626C9 /* FastRuleClassifier.swift */; };
+		CF92AA6D6114CDCE8F063AD5 /* QuickWidgetEntryIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2028DB31F6EACCE337BFF1C7 /* QuickWidgetEntryIntent.swift */; };
+		D3767F0BFD8E808A0E189489 /* QuickWidgetEntryIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2028DB31F6EACCE337BFF1C7 /* QuickWidgetEntryIntent.swift */; };
+		D3864452415AAB6DF9DBE71E /* WidgetOpenState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCA63F884690B17D0683578C /* WidgetOpenState.swift */; };
+		E30452104CD9458BFC59F4FF /* InsightsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF1A4D18A0D34C7DAE35AFA /* InsightsViewModel.swift */; };
+		E5B0E203197872306FB0E2F8 /* EntryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B44735E610F24869B2A598 /* EntryCard.swift */; };
+		F4CB742A3A306AB13AAD3532 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3D6ED66EB3ABF10C0217C45 /* InsightsView.swift */; };
+		F8C99814578A8F65979C3374 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9226DA53415154BEA9846758 /* EntryDetailView.swift */; };
+		FB5AB629C49ACFE5CA0BCEA6 /* ScriblWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C9FF511C1DFA428A11AC717 /* ScriblWidget.swift */; };
+		FEBAD2FC04BC8C68290F08F1 /* ClassificationToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = F18C3D547C6223430091D7EA /* ClassificationToast.swift */; };
+		FF8CDBD2DF817AB66F3DD510 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0089E4ABB5CF153180394540 /* Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DB489F30BBED02C550505723 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C509FB502473FF859BB995E0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D26111CBC51E6543B53508DE;
+			remoteInfo = ScriblWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B24BDD3ED7E1E162486E3A8E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0464988204BE9F6F4EBF3861 /* ScriblWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0089E4ABB5CF153180394540 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		114F5DF14840C12B61D604BF /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		13CEAFB3C30DD7040DF3533B /* TimelineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineViewModel.swift; sourceTree = "<group>"; };
+		186D60B49CD447384DD9643F /* ScriblWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScriblWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DFECF0CFEB1481B09A42E1D /* AddEntryIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEntryIntent.swift; sourceTree = "<group>"; };
+		1EA2ADA3F9B73108A35DC2FE /* WidgetDataSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataSync.swift; sourceTree = "<group>"; };
+		2028DB31F6EACCE337BFF1C7 /* QuickWidgetEntryIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickWidgetEntryIntent.swift; sourceTree = "<group>"; };
+		299127E41F02AC6D57AB750A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		29A3A449CC01010911714DDA /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		2DB8EA4A6836F2E83FBC1FB0 /* MLXModel */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MLXModel; path = Scribl/Resources/MLXModel; sourceTree = SOURCE_ROOT; };
+		332A3D6834C3554AE8CC8187 /* TagInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagInputView.swift; sourceTree = "<group>"; };
+		3D801D4730D46A2D0E0A6172 /* Scribl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scribl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D81E7134418AB713D1BECB6 /* LocalLLMClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLLMClassifier.swift; sourceTree = "<group>"; };
+		606FCAB9E6F24126BE5CB6FB /* QuickEntryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickEntryViewModel.swift; sourceTree = "<group>"; };
+		6303B9910A94C7E6DEC8F890 /* CategoryPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryPicker.swift; sourceTree = "<group>"; };
+		6450FA7E34F54890FED241AF /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		6C9FF511C1DFA428A11AC717 /* ScriblWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriblWidget.swift; sourceTree = "<group>"; };
+		6F6AFD896EFC7ED87CFA8084 /* ScriblShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriblShortcuts.swift; sourceTree = "<group>"; };
+		74D8C6018D073A58AFF67CF8 /* UserCorrection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserCorrection.swift; sourceTree = "<group>"; };
+		80CC0D6A6630C30D1473E73F /* ProcessingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessingState.swift; sourceTree = "<group>"; };
+		82B44735E610F24869B2A598 /* EntryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryCard.swift; sourceTree = "<group>"; };
+		871F1664AEECFC94602313ED /* SearchEntryIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchEntryIntent.swift; sourceTree = "<group>"; };
+		875DD2BE5E44F7E4A3312C9E /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		90157C17FE6F7EBDBB4FA566 /* ClassificationLearner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationLearner.swift; sourceTree = "<group>"; };
+		918AAFB863A5AF026DD72C1A /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		9226DA53415154BEA9846758 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		93A8878B9448B62525F68DA9 /* MoodPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodPicker.swift; sourceTree = "<group>"; };
+		95423B62A0933BBCC256A31D /* QuickEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickEntryView.swift; sourceTree = "<group>"; };
+		9854B9C8C1A7AB7D0B0427FF /* ScriblApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriblApp.swift; sourceTree = "<group>"; };
+		9951F598D4BA80C2213E39E0 /* Scribl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Scribl.entitlements; sourceTree = "<group>"; };
+		9FF1A4D18A0D34C7DAE35AFA /* InsightsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsViewModel.swift; sourceTree = "<group>"; };
+		A3D6ED66EB3ABF10C0217C45 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		BB88757B218AFFDD1E469721 /* CategoryClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryClassifier.swift; sourceTree = "<group>"; };
+		BD0694550F5C817EDDB09D41 /* ScriblEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriblEntry.swift; sourceTree = "<group>"; };
+		D3215094792F8D5643203CD9 /* CategoryManageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryManageView.swift; sourceTree = "<group>"; };
+		D33E4F3E33B7CD6841B626C9 /* FastRuleClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastRuleClassifier.swift; sourceTree = "<group>"; };
+		D69593A3053EFD0559942B66 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D6BE9A75FF5609AA6158890A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D754A468777D6B25B1191D54 /* EntryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryRepository.swift; sourceTree = "<group>"; };
+		DCA63F884690B17D0683578C /* WidgetOpenState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetOpenState.swift; sourceTree = "<group>"; };
+		E49735FCFCC49BAAA3CDB590 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		E9FD8A677454F59E6FCF3758 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		EC8CD579EC6851EF5AF385C1 /* DataQueryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataQueryService.swift; sourceTree = "<group>"; };
+		F18C3D547C6223430091D7EA /* ClassificationToast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationToast.swift; sourceTree = "<group>"; };
+		FC22D677C9A5F4DB77BB2362 /* ScriblWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScriblWidget.entitlements; sourceTree = "<group>"; };
+		FC97191EA15F0D89940069F4 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		202D03CFED695460542F3273 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				855046222577996C016384D8 /* WidgetKit.framework in Frameworks */,
+				995910336C7E30D3B9425E4D /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33F0FBB7E4132AC9D7215660 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B38258C5CF0540CAC81FE708 /* MLXLLM in Frameworks */,
+				7D26231C54119FBEF3F74E8F /* MLXLMCommon in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1054ADC00E8818FA4E5A36E4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				29A3A449CC01010911714DDA /* Category.swift */,
+				BD0694550F5C817EDDB09D41 /* ScriblEntry.swift */,
+				875DD2BE5E44F7E4A3312C9E /* Tag.swift */,
+				74D8C6018D073A58AFF67CF8 /* UserCorrection.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1288FB9EEB9C4E52CB95B16B /* ScriblWidget */ = {
+			isa = PBXGroup;
+			children = (
+				299127E41F02AC6D57AB750A /* Info.plist */,
+				FC22D677C9A5F4DB77BB2362 /* ScriblWidget.entitlements */,
+				6C9FF511C1DFA428A11AC717 /* ScriblWidget.swift */,
+			);
+			path = ScriblWidget;
+			sourceTree = "<group>";
+		};
+		281302B75EE4FB0EFDA80CA9 /* EntryDetail */ = {
+			isa = PBXGroup;
+			children = (
+				9226DA53415154BEA9846758 /* EntryDetailView.swift */,
+			);
+			path = EntryDetail;
+			sourceTree = "<group>";
+		};
+		3107D473C9020A17CB424336 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				E9FD8A677454F59E6FCF3758 /* CalendarView.swift */,
+				918AAFB863A5AF026DD72C1A /* CalendarViewModel.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		3D1DFE986E730763C81B028B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				D3215094792F8D5643203CD9 /* CategoryManageView.swift */,
+				D69593A3053EFD0559942B66 /* SettingsView.swift */,
+				6450FA7E34F54890FED241AF /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		416A2ACD2D6255A15E657CE0 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				D754A468777D6B25B1191D54 /* EntryRepository.swift */,
+				1EA2ADA3F9B73108A35DC2FE /* WidgetDataSync.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		61E1CB2B0A0F727A03E38535 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				1054ADC00E8818FA4E5A36E4 /* Models */,
+				E6178EE3934D940A8785854C /* Services */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		62224B7862A64E8ED618B710 /* Scribl */ = {
+			isa = PBXGroup;
+			children = (
+				9951F598D4BA80C2213E39E0 /* Scribl.entitlements */,
+				9854B9C8C1A7AB7D0B0427FF /* ScriblApp.swift */,
+				7E83303C038DCEC090144DE3 /* Data */,
+				61E1CB2B0A0F727A03E38535 /* Domain */,
+				DDB6B45B5D5C886AC7E74E00 /* Intents */,
+				879769FF119909051E27966C /* Presentation */,
+				AE5C2D3756AB99189FFB102A /* Resources */,
+				91360AAD7600F73EE2314098 /* Utilities */,
+			);
+			path = Scribl;
+			sourceTree = "<group>";
+		};
+		7978C0E729585B5A4F39F4FA /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				A3D6ED66EB3ABF10C0217C45 /* InsightsView.swift */,
+				9FF1A4D18A0D34C7DAE35AFA /* InsightsViewModel.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		7E83303C038DCEC090144DE3 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				416A2ACD2D6255A15E657CE0 /* Repository */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		879769FF119909051E27966C /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				3107D473C9020A17CB424336 /* Calendar */,
+				E5C95DF2B540C9E81BC70B24 /* Components */,
+				281302B75EE4FB0EFDA80CA9 /* EntryDetail */,
+				7978C0E729585B5A4F39F4FA /* Insights */,
+				B8ABFF5F8BCC76C708D55B5A /* QuickEntry */,
+				3D1DFE986E730763C81B028B /* Settings */,
+				F9837CB55D3414354350D3E2 /* Timeline */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		91360AAD7600F73EE2314098 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				0089E4ABB5CF153180394540 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		988BCFAFE096CD848EB5CF98 = {
+			isa = PBXGroup;
+			children = (
+				2DB8EA4A6836F2E83FBC1FB0 /* MLXModel */,
+				62224B7862A64E8ED618B710 /* Scribl */,
+				1288FB9EEB9C4E52CB95B16B /* ScriblWidget */,
+				B80EC359A3AFFEDA1081B063 /* Shared */,
+				E373A256FC906375B8229FD5 /* Frameworks */,
+				C48C8C94386F6A924FA9BD5D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE5C2D3756AB99189FFB102A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D6BE9A75FF5609AA6158890A /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B80EC359A3AFFEDA1081B063 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2028DB31F6EACCE337BFF1C7 /* QuickWidgetEntryIntent.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B8ABFF5F8BCC76C708D55B5A /* QuickEntry */ = {
+			isa = PBXGroup;
+			children = (
+				95423B62A0933BBCC256A31D /* QuickEntryView.swift */,
+				606FCAB9E6F24126BE5CB6FB /* QuickEntryViewModel.swift */,
+			);
+			path = QuickEntry;
+			sourceTree = "<group>";
+		};
+		C48C8C94386F6A924FA9BD5D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3D801D4730D46A2D0E0A6172 /* Scribl.app */,
+				186D60B49CD447384DD9643F /* ScriblWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DDB6B45B5D5C886AC7E74E00 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				1DFECF0CFEB1481B09A42E1D /* AddEntryIntent.swift */,
+				6F6AFD896EFC7ED87CFA8084 /* ScriblShortcuts.swift */,
+				871F1664AEECFC94602313ED /* SearchEntryIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		E373A256FC906375B8229FD5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FC97191EA15F0D89940069F4 /* SwiftUI.framework */,
+				114F5DF14840C12B61D604BF /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E5C95DF2B540C9E81BC70B24 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6303B9910A94C7E6DEC8F890 /* CategoryPicker.swift */,
+				F18C3D547C6223430091D7EA /* ClassificationToast.swift */,
+				82B44735E610F24869B2A598 /* EntryCard.swift */,
+				93A8878B9448B62525F68DA9 /* MoodPicker.swift */,
+				80CC0D6A6630C30D1473E73F /* ProcessingState.swift */,
+				332A3D6834C3554AE8CC8187 /* TagInputView.swift */,
+				DCA63F884690B17D0683578C /* WidgetOpenState.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E6178EE3934D940A8785854C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB88757B218AFFDD1E469721 /* CategoryClassifier.swift */,
+				90157C17FE6F7EBDBB4FA566 /* ClassificationLearner.swift */,
+				EC8CD579EC6851EF5AF385C1 /* DataQueryService.swift */,
+				D33E4F3E33B7CD6841B626C9 /* FastRuleClassifier.swift */,
+				4D81E7134418AB713D1BECB6 /* LocalLLMClassifier.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F9837CB55D3414354350D3E2 /* Timeline */ = {
+			isa = PBXGroup;
+			children = (
+				E49735FCFCC49BAAA3CDB590 /* TimelineView.swift */,
+				13CEAFB3C30DD7040DF3533B /* TimelineViewModel.swift */,
+			);
+			path = Timeline;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28F9818690ABFE3986B571FB /* Scribl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE81E3BF8B1F3835B38C0D46 /* Build configuration list for PBXNativeTarget "Scribl" */;
+			buildPhases = (
+				EC51414BDCFC6538B536A51B /* Sources */,
+				AC3D3B7A77ADE6B644AA5DD6 /* Resources */,
+				33F0FBB7E4132AC9D7215660 /* Frameworks */,
+				B24BDD3ED7E1E162486E3A8E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				55CCD14DBACEE7473D8C9F88 /* PBXTargetDependency */,
+			);
+			name = Scribl;
+			packageProductDependencies = (
+				1C3E77535464EF285F2A8C60 /* MLXLLM */,
+				2E794561662AC634E81E0EA5 /* MLXLMCommon */,
+			);
+			productName = Scribl;
+			productReference = 3D801D4730D46A2D0E0A6172 /* Scribl.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D26111CBC51E6543B53508DE /* ScriblWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DABD2232743B926D9384869 /* Build configuration list for PBXNativeTarget "ScriblWidget" */;
+			buildPhases = (
+				CEB80E05BA9CFBD713CA1CB9 /* Sources */,
+				202D03CFED695460542F3273 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScriblWidget;
+			packageProductDependencies = (
+			);
+			productName = ScriblWidget;
+			productReference = 186D60B49CD447384DD9643F /* ScriblWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C509FB502473FF859BB995E0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9CD461205DA1706B480F6D91 /* Build configuration list for PBXProject "Scribl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 988BCFAFE096CD848EB5CF98;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D605A94AFC3CF6D75B7BEE07 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C48C8C94386F6A924FA9BD5D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				28F9818690ABFE3986B571FB /* Scribl */,
+				D26111CBC51E6543B53508DE /* ScriblWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC3D3B7A77ADE6B644AA5DD6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BF5B77D18874764FB935A22 /* Assets.xcassets in Resources */,
+				C53AE10C9F6CB778EED7370D /* MLXModel in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CEB80E05BA9CFBD713CA1CB9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF92AA6D6114CDCE8F063AD5 /* QuickWidgetEntryIntent.swift in Sources */,
+				FB5AB629C49ACFE5CA0BCEA6 /* ScriblWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC51414BDCFC6538B536A51B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5A39E55D58EA9208F75873B /* AddEntryIntent.swift in Sources */,
+				24470FE4F55D694745519E09 /* CalendarView.swift in Sources */,
+				6893B4E791C76F64FDB2C4C6 /* CalendarViewModel.swift in Sources */,
+				1556DFB82E3C424E47EA6A5B /* Category.swift in Sources */,
+				A3CA08AD4616B23C31DC2769 /* CategoryClassifier.swift in Sources */,
+				85F2CB9CE459A02307B40038 /* CategoryManageView.swift in Sources */,
+				29DE94EC094176BF43382846 /* CategoryPicker.swift in Sources */,
+				A79D48E6B6882A335EEB52E7 /* ClassificationLearner.swift in Sources */,
+				FEBAD2FC04BC8C68290F08F1 /* ClassificationToast.swift in Sources */,
+				8F25FAF5E2F6DD11080853DB /* DataQueryService.swift in Sources */,
+				E5B0E203197872306FB0E2F8 /* EntryCard.swift in Sources */,
+				F8C99814578A8F65979C3374 /* EntryDetailView.swift in Sources */,
+				4F239CE70DFB651C82CC5DA0 /* EntryRepository.swift in Sources */,
+				FF8CDBD2DF817AB66F3DD510 /* Extensions.swift in Sources */,
+				CF83790AB51D776F6AE65383 /* FastRuleClassifier.swift in Sources */,
+				F4CB742A3A306AB13AAD3532 /* InsightsView.swift in Sources */,
+				E30452104CD9458BFC59F4FF /* InsightsViewModel.swift in Sources */,
+				C0B1920CF009EBCD8321645B /* LocalLLMClassifier.swift in Sources */,
+				CB949070487368E3EE403ADD /* MoodPicker.swift in Sources */,
+				4252150D3B137202C066D27C /* ProcessingState.swift in Sources */,
+				50F99678FF96A19BD362E97D /* QuickEntryView.swift in Sources */,
+				18F90D05E798176CC96FEA7E /* QuickEntryViewModel.swift in Sources */,
+				D3767F0BFD8E808A0E189489 /* QuickWidgetEntryIntent.swift in Sources */,
+				24F24857DB233EF8DE5FF43D /* ScriblApp.swift in Sources */,
+				2EB2BD6536D334D3858E78C3 /* ScriblEntry.swift in Sources */,
+				4690F6BCC2B8D5D25428FD70 /* ScriblShortcuts.swift in Sources */,
+				4B9CB61FD1BF1E16555A1D9F /* SearchEntryIntent.swift in Sources */,
+				528C54F3961673368C2505A5 /* SettingsView.swift in Sources */,
+				A5AB0429C047BB35B16EB514 /* SettingsViewModel.swift in Sources */,
+				C98492861415510E6104F528 /* Tag.swift in Sources */,
+				CF3665E26427D3A9D0C9239D /* TagInputView.swift in Sources */,
+				21E3B5C53C14D951C6F3D936 /* TimelineView.swift in Sources */,
+				7D2AF398F5906A6FF4395DE8 /* TimelineViewModel.swift in Sources */,
+				879FCEAE5633F54412FCB395 /* UserCorrection.swift in Sources */,
+				39012197514A56FCB5B5CEBC /* WidgetDataSync.swift in Sources */,
+				D3864452415AAB6DF9DBE71E /* WidgetOpenState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		55CCD14DBACEE7473D8C9F88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D26111CBC51E6543B53508DE /* ScriblWidget */;
+			targetProxy = DB489F30BBED02C550505723 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2517D5741C6BB84F310A6DEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Scribl/Scribl.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 4M483KR9HY;
+				INFOPLIST_KEY_CFBundleDisplayName = "끄적";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scribl.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4A77434818395C36A3200766 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		54AB675F375DCDFF52E353FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScriblWidget/ScriblWidget.entitlements;
+				DEVELOPMENT_TEAM = 4M483KR9HY;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScriblWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scribl.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8FB9050C2725222AA298E373 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Scribl/Scribl.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 4M483KR9HY;
+				INFOPLIST_KEY_CFBundleDisplayName = "끄적";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scribl.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9B8F0A527186808CA3B48217 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		F89124852CA773FB4BCED6E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ScriblWidget/ScriblWidget.entitlements;
+				DEVELOPMENT_TEAM = 4M483KR9HY;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ScriblWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scribl.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4DABD2232743B926D9384869 /* Build configuration list for PBXNativeTarget "ScriblWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F89124852CA773FB4BCED6E9 /* Debug */,
+				54AB675F375DCDFF52E353FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9CD461205DA1706B480F6D91 /* Build configuration list for PBXProject "Scribl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A77434818395C36A3200766 /* Debug */,
+				9B8F0A527186808CA3B48217 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE81E3BF8B1F3835B38C0D46 /* Build configuration list for PBXNativeTarget "Scribl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FB9050C2725222AA298E373 /* Debug */,
+				2517D5741C6BB84F310A6DEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D605A94AFC3CF6D75B7BEE07 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm";
+			requirement = {
+				kind = exactVersion;
+				version = 2.31.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C3E77535464EF285F2A8C60 /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D605A94AFC3CF6D75B7BEE07 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLLM;
+		};
+		2E794561662AC634E81E0EA5 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D605A94AFC3CF6D75B7BEE07 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C509FB502473FF859BB995E0 /* Project object */;
+}
